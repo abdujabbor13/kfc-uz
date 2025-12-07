@@ -1,0 +1,1108 @@
+{
+  "menuData": [
+    {
+      "id": 1,
+      "category": "Burgerlar",
+      "items": [
+        {
+          "id": 1,
+          "title": "BIG SANDERS BURGER ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/medium/medium_5122.jpg",
+          "info": "Original Big Sanders burger – nihoyatda katta va ishtahaochar! U ko‘p pishloq, barra sabzavotlar va sous, og‘izda eriydigan bulkacha va Polkovnik Sandersning maxfiy retsepti bo‘yicha 11 ta giyoh va ziravorlarning ideal uyg‘unligida sara tovuq go‘shtidan tayyorlangan yumshoqqina va xushbo‘y Stripslardan iborat.",
+          "price": "38000",
+          "recomended": true
+        },
+        {
+          "id": 2,
+          "title": "SANDERS BURGER ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/5121.jpg",
+          "info": "Premial KFC burgerining betakror ta'mini yaratish uchun har jihatdan puxta o‘ylab tayyorlangan noyob retsept. Qaymoqli Briosh bulkachasi, ikki hissali Chedder pishlog‘i, marinadlangan bodring, karsillama salat va original panirovkadagi afsonaviy lahm tovuq go‘shti — bundan a'losini topolmaysiz!",
+          "price": "33000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "SHEF TAUER ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4472.jpg",
+          "info": "Sezar' sousi, original tolqinda file, xashbraun, pishloq bo‘lagi, aysberg salati va pomidor, hammasi bug‘doy bulochkasi ichida.",
+          "price": "30000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "SHEFBURGER ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4474.jpg",
+          "info": "tovuq go‘shti, pomidor, salat bargi, Sezar' sousi va bulochka!",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "CHIZBURGER",
+          "url": "https://kfc.com.uz/admin/files/5850.jpg",
+          "info": "Jo‘xori talqoni sepilgan bulochka, original panirovkada sarxil strips, piyoz, Chedder pishlog‘i, bodring, xantalli sous va ketchup.",
+          "price": "21000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "БУСТЕР БУРГЕР",
+          "url": "https://kfc.com.uz/admin/files/5537.jpg",
+          "info": "“Burger” sousi, original strips, xashbraun, pishloq bo‘lagi, aysberg salati va marinadlangan ta'mli bodring, hammasi bug‘doy bulochkasi ichida.",
+          "price": "19000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "CHIZBURGER DE LYUKS",
+          "url": "https://kfc.com.uz/admin/files/5847.jpg",
+          "info": "Xantalli sous, ketchup, original panirovkada tovuq go‘shti, piyoz, chedder pishlog‘i, bodring va pomidor tilimchalari, salat bargi, jo‘xori talqoni sepilgan bulochka",
+          "price": "25000",
+          "recomended": true
+        },
+        {
+          "id": 8,
+          "title": "BIG SANDERS BURGER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/5124.jpg",
+          "info": "Original Big Sanders burger – nihoyatda katta va ishtahaochar! U ko‘p pishloq, barra sabzavotlar va sous, og‘izda eriydigan bulkacha va Polkovnik Sandersning maxfiy retsepti bo‘yicha 11 ta giyoh va ziravorlarning ideal uyg‘unligida sara tovuq go‘shtidan tayyorlangan yumshoqqina va xushbo‘y Stripslardan",
+          "price": "38000",
+          "recomended": true
+        },
+        {
+          "id": 9,
+          "title": "SANDERS BURGER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/5123.jpg",
+          "info": "Premial KFC burgerining betakror ta'mini yaratish uchun har jihatdan puxta o‘ylab tayyorlangan noyob retsept. Qaymoqli Briosh bulkachasi, ikki hissali Chedder pishlog‘i, marinadlangan bodring, karsillama salat va original panirovkadagi afsonaviy lahm tovuq go‘shti — bundan a'losini topolmaysiz!",
+          "price": "33000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "SHEF TAUER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/4473.jpg",
+          "info": "“Burger” sousi, Achchiq tolqinda sersuv file, xashbraun, pishloq bo‘lagi, aysberg salati va marinadlangan ta'mli bodring, hammasi bug‘doy bulochkasi ichida.",
+          "price": "30000",
+          "recomended": true
+        },
+        {
+          "id": 11,
+          "title": "SHEFBURGER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/4475.jpg",
+          "info": "Hot&spicy panirovkasida achchiq tovuq go‘shti, salat bargi, marinadlangan  ta'mli bodring, piyoz, “Burger” sousi va kunjutli bulochka!",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 12,
+          "title": "LONGER",
+          "url": "https://kfc.com.uz/admin/files/4450.jpg",
+          "info": "Sarxil tovuq go‘shti, marinadlangan bodring va ishtahaochar sous",
+          "price": "15000",
+          "recomended": false
+        },
+        {
+          "id": 13,
+          "title": "БУСТЕР БУРГЕР ДЖУНИОР",
+          "url": "https://kfc.com.uz/admin/files/5538.jpg",
+          "info": "“Burger” sousi, original strips, pishloq bo‘lagi, aysberg salati va marinadlangan ta'mli bodring, hammasi bug‘doy bulochkasi ichida.",
+          "price": "15000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "salad",
+      "items": [
+        {
+          "id": 1,
+          "title": "COLESLAW",
+          "url": "https://kfc.com.uz/admin/files/5529.jpg",
+          "info": "Kolslou - bu, original kolsou sousi qo'shilgan yangi tug'ralgan karam va sabzi salati. Tovuq hamda burgerlar uchun ajoyib qo'shimcha!",
+          "price": "11000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "TERIYAKI SALAD",
+          "url": "https://kfc.com.uz/admin/files/5530.jpg",
+          "info": "Aysberg salati, pomidor, shirali qarsildoq baytslari teriyaki sousi bilan salat!",
+          "price": "27000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Tvisterlar",
+      "items": [
+        {
+          "id": 1,
+          "title": "BOKSMASTER ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4479.jpg",
+          "info": "Original qirsillama panirovkada sarxil tovuq go‘shti, pishloq bo‘lakchasi, pomidor tilimchasi, salat bargi, xashbraun, mayin sous va bug‘doy noni",
+          "price": "33000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "TVISTER KEBAB ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/5556.jpg",
+          "info": "Fri kartoshkasi, salatning qarsildoq barglari, yangi tomatlar, tuzlangan bodiringlar, nozik piyoz va bir bo‘lak pishloq bilan birgalikda “11ta giyohlar va ziravorlar” noyob panirovkada qovurilgan tovuq lahm go‘shtining sersuv bo‘laklari. Va bularning hammasi qovurilgan bug‘doy obinonida Burger Klassik mayin qaylasi va ketchup ostida.",
+          "price": "29000",
+          "recomended": true
+        },
+        {
+          "id": 3,
+          "title": "TVISTER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/4478.jpg",
+          "info": "Achchiq panirovkada tovuq go‘shti, salat bargi, pomidor bo‘laklari, sous va bug‘doy noni.",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "TVISTER ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4477.jpg",
+          "info": "Original panirovkada yumshoq tovuq go‘shti, salat bargi, pomidor bo‘laklari, sous va bug‘doy noni.",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "MEGA TVISTER",
+          "url": "https://kfc.com.uz/admin/files/5576.jpg",
+          "info": "3 dona shirali Original Stripslar, tuzlangan bodring, kartoshka fri, Kolslou salati, ketchup va mayonez. Mega katta, mega to'yimli, mega mazali!",
+          "price": "35000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "SHEF PITA ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/5853.jpg",
+          "info": "Shef Pita — bu haqiqiy lazzat asari! Qarsildoq tovuq filesi, yangi sabzavotlar, xushbo‘y ko‘katlar, achchiq xalapeno va maxsus original sous birlashmasi, mukammal ta’m uyg‘unligini yaratadi. Har bir luqma — Shef darajasidagi zavq!",
+          "price": "28000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "BOKSMASTER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/4480.jpg",
+          "info": "O'tkir  qirsillama panirovkada sarxil tovuq go‘shti, pishloq bo‘lakchasi, pomidor tilimchasi, salat bargi, xashbraun, mayin sous va bug‘doy noni",
+          "price": "33000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "TVISTER KEBAB ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/5555.jpg",
+          "info": "Fri kartoshkasi, salatning qarsildoq barglari, yangi tomatlar, tuzlangan bodiringlar, nozik piyoz va bir bo‘lak pishloq bilan birgalikda “11ta giyohlar va ziravorlar” noyob panirovkada qovurilgan tovuq lahm go‘shtining sersuv bo‘laklari. Va bularning hammasi qovurilgan bug‘doy obinonida Burger Klassik mayin qaylasi va ketchup ostida.",
+          "price": "29000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "TVISTER VEDJI",
+          "url": "https://kfc.com.uz/admin/files/4482.jpg",
+          "info": "Xashbraun kotletasi, pishloq bo‘lakchasi, salat bargi, pomidor bo‘laklari, mayin sous va bug‘doy noni",
+          "price": "23000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "TVISTER DJUNIOR",
+          "url": "https://kfc.com.uz/admin/files/4481.jpg",
+          "info": "Pishloqli kulcha, original panirovkada baytslar, xantal, ketchup, pishloq, marinadlangan bodringchalar va piyoz.",
+          "price": "15000",
+          "recomended": false
+        },
+        {
+          "id": 11,
+          "title": "MEGA TVISTER ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/5579.jpg",
+          "info": "3 dona shirali Achchiq Stripslar, tuzlangan bodring, kartoshka fri, Kolslou salati, ketchup va mayonez. Mega katta, mega to'yimli, mega mazali! ",
+          "price": "35000",
+          "recomended": false
+        },
+        {
+          "id": 12,
+          "title": "SHEF PITA ACHCHIQ",
+          "url": "https://kfc.com.uz/admin/files/5830.jpg",
+          "info": "Shef Pita — bu haqiqiy lazzat asari! Qarsildoq tovuq filesi, yangi sabzavotlar, xushbo‘y ko‘katlar, achchiq xalapeno va maxsus original sous birlashmasi, mukammal ta’m uyg‘unligini yaratadi. Har bir luqma — Shef darajasidagi zavq!",
+          "price": "28000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Basketlar",
+      "items": [
+        {
+          "id": 1,
+          "title": "BASKET L (26 ACHCHIQ QANOT)",
+          "url": "https://kfc.com.uz/admin/files/4485.jpg",
+          "info": "Achchiq panirovkadagi 26 ta tovuq qanotchalari",
+          "price": "150000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "BASKET S (12 ACHCHIQ QANOT)",
+          "url": "https://kfc.com.uz/admin/files/4487.jpg",
+          "info": "Achchiq panirovkadagi 12 ta tovuq qanotchalari",
+          "price": "78000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "BUCKET 10 DRUMSTICKS",
+          "url": "https://kfc.com.uz/admin/files/4457.jpg",
+          "info": "Баскетнинг кўпи бўлмайди. Янгиликни кўтиб олинг. 10 та оёқчали баскет",
+          "price": "110000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "ACHCHIQ DUET BASKETI",
+          "url": "https://kfc.com.uz/admin/files/5784.jpg",
+          "info": "KFCning dunyoga mashhur taomlari bizning Basketda! Siz uchun ajoyib ulfatlarni – sarxil tovuq go‘shti, jizillatuvchi, achchiqqina qanotlarni, mayin stripslarni va kartoshka-frini to‘pladik. Ko‘plik qilmaydi! Basket tarkibiga quyidagilar kiradi: 2 ta oyoq, 4 ta tovuq qanoti*, original panirovkaga bulangan 2 ta strips, 1 ta kartoshka-fri. *Qanot – bitta yoki ikkita suyakli, bir falangali qism",
+          "price": "85000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "SANDERS BASKET",
+          "url": "https://kfc.com.uz/admin/files/5432.jpg",
+          "info": "1 ta oyoq, 2 ta achchiq kanot, 2 ta strips, 4 ta bayts",
+          "price": "45000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "BASKET M (18 ACHCHIQ QANOT)",
+          "url": "https://kfc.com.uz/admin/files/4486.jpg",
+          "info": "Achchiq panirovkadagi 18 ta tovuq qanotchalari",
+          "price": "110000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "KАTTА BАYTSLАR",
+          "url": "https://kfc.com.uz/admin/files/4502.jpg",
+          "info": "Sevimli baystlar endi yumshoq ta'mga ega! Sersuv tovuq bo'lakchalari qarsildoq panirovkada.",
+          "price": "38000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "DUET ORIGINAL BASKETI",
+          "url": "https://kfc.com.uz/admin/files/5783.jpg",
+          "info": "KFCning dunyoga mashhur taomlari bizning Basketda! Siz uchun ajoyib ulfatlarni – sarxil tovuq go‘shti, jizillatuvchi, achchiqqina qanotlarni, mayin stripslarni va kartoshka-frini to‘pladik. Ko‘plik qilmaydi!Basket tarkibiga quyidagilar kiradi: 2 ta oyoq, 4 ta tovuq qanoti*, original panirovkaga bulangan 2 ta strips, 1 ta kartoshka-fri. *Qanot – bitta yoki ikkita suyakli, bir falangali qism.",
+          "price": "85000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "Achchiq basket",
+          "url": "https://kfc.com.uz/admin/files/5785.png",
+          "info": "Achchiq basket",
+          "price": "60000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "PATI BASKETI",
+          "url": "https://kfc.com.uz/admin/files/5786.jpg",
+          "info": "KFCda super, mega shodlik ulashuvchi “Pati Basketi”ni tatib ko‘ring. Qirsillovchi ishtahaochar kartoshka, 6 ta bayts bo‘lagi va pishloqli sous. Sizga yoqib qolad",
+          "price": "25000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Suvli tovuq",
+      "items": [
+        {
+          "id": 1,
+          "title": "8 TA ACHCHIQ QANOT",
+          "url": "https://kfc.com.uz/admin/files/4492.jpg",
+          "info": "Bizdagi yondiruvchi ziravorlar qo‘shilgan qirsillama panirovkaga bulangan achchiqqina tovuq qanotlari – haqiqiy olov! *Qanot – bitta yoki ikkita suyakli, bir falangali qism.",
+          "price": "50000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "3 TA ACHCHIQ QANOT",
+          "url": "https://kfc.com.uz/admin/files/4490.jpg",
+          "info": "Bizdagi yondiruvchi ziravorlar qo‘shilgan qirsillama panirovkaga bulangan achchiqqina tovuq qanotlari – haqiqiy olov! *Qanot – bitta yoki ikkita suyakli, bir falangali qism.",
+          "price": "21000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "8 TA ACHCHIQ STRIPS",
+          "url": "https://kfc.com.uz/admin/files/4499.jpg",
+          "info": "Yumshoq tovuq go‘shtini polkovnik Sanders yaratgan noyob, qo‘l mehnatiga asoslangan usul bilan, panirovkaga bulab, pishiramiz. Mukammal ta'm!.",
+          "price": "48000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "5 TA ACHCHIQ STRIPS",
+          "url": "https://kfc.com.uz/admin/files/4498.jpg",
+          "info": "Yumshoq tovuq go‘shtini polkovnik Sanders yaratgan noyob, qo‘l mehnatiga asoslangan usul bilan, panirovkaga bulab, pishiramiz. Mukammal ta'm!",
+          "price": "32000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "3 TA ACHCHIQ STRIPS",
+          "url": "https://kfc.com.uz/admin/files/4501.jpg",
+          "info": "Yumshoq tovuq go‘shtini polkovnik Sanders yaratgan noyob, qo‘l mehnatiga asoslangan usul bilan, panirovkaga bulab, pishiramiz. Mukammal ta'm!",
+          "price": "21000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "NAGGETSLAR 8 TA",
+          "url": "https://kfc.com.uz/admin/files/4506.jpg",
+          "info": "Try the nuggets from Sanders! It's satisfying and delicious!.",
+          "price": "20000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "KАTTА BАYTSLАR",
+          "url": "https://kfc.com.uz/admin/files/4502.jpg",
+          "info": "Sevimli baystlar endi yumshoq ta'mga ega! Sersuv tovuq bo'lakchalari qarsildoq panirovkada.",
+          "price": "38000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "BAYTSLAR S",
+          "url": "https://kfc.com.uz/admin/files/4503.jpg",
+          "info": "Sevimli baystlar endi yumshoq ta'mga ega! Sersuv tovuq bo'lakchalari qarsildoq panirovkada.",
+          "price": "18000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "TERIYAKI BITES",
+          "url": "https://kfc.com.uz/admin/files/5532.jpg",
+          "info": "Teriyaki sousi bilan boyitilgan shirali qarsildoq baytslari.",
+          "price": "30000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "5 TA ACHCHIQ QANOT",
+          "url": "https://kfc.com.uz/admin/files/4491.jpg",
+          "info": "Bizdagi yondiruvchi ziravorlar qo‘shilgan qirsillama panirovkaga bulangan achchiqqina tovuq qanotlari – haqiqiy olov! *Qanot – bitta yoki ikkita suyakli, bir falangali qism.",
+          "price": "34000",
+          "recomended": false
+        },
+        {
+          "id": 11,
+          "title": "8 TA STRIPS ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4496.jpg",
+          "info": "Yumshoq tovuq go‘shtini polkovnik Sanders yaratgan noyob, qo‘l mehnatiga asoslangan usul bilan, panirovkaga bulab, pishiramiz. Mukammal ta'm!",
+          "price": "48000",
+          "recomended": false
+        },
+        {
+          "id": 12,
+          "title": "5 TA STRIPS ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4497.jpg",
+          "info": "Yumshoq tovuq go‘shtini polkovnik Sanders yaratgan noyob, qo‘l mehnatiga asoslangan usul bilan, panirovkaga bulab, pishiramiz. Mukammal ta'm!",
+          "price": "32000",
+          "recomended": false
+        },
+        {
+          "id": 13,
+          "title": "3 TA STRIPS ORIGINAL",
+          "url": "https://kfc.com.uz/admin/files/4500.jpg",
+          "info": "Yumshoq tovuq go‘shtini polkovnik Sanders yaratgan noyob, qo‘l mehnatiga asoslangan usul bilan, panirovkaga bulab, pishiramiz. Mukammal ta'm!",
+          "price": "21000",
+          "recomended": false
+        },
+        {
+          "id": 14,
+          "title": "NAGGETSLAR 18 TA",
+          "url": "https://kfc.com.uz/admin/files/4505.jpg",
+          "info": "Sandersdan naggetslarni tatib ko‘ring! Juda mazzali va to‘yimli! Naggetslar hammaga yetadi.",
+          "price": "38000",
+          "recomended": false
+        },
+        {
+          "id": 15,
+          "title": "NAGGETSLAR 6 TA",
+          "url": "https://kfc.com.uz/admin/files/4507.jpg",
+          "info": "Sandersdan naggetslarni tatib ko‘ring! Juda mazzali va to‘yimli!",
+          "price": "16000",
+          "recomended": false
+        },
+        {
+          "id": 16,
+          "title": "BAYTSLAR M",
+          "url": "https://kfc.com.uz/admin/files/4504.jpg",
+          "info": "Sevimli baystlar endi yumshoq ta'mga ega! Sersuv tovuq bo'lakchalari qarsildoq panirovkada.",
+          "price": "24000",
+          "recomended": false
+        },
+        {
+          "id": 17,
+          "title": "TERIYAKI WINGS",
+          "url": "https://kfc.com.uz/admin/files/5531.jpg",
+          "info": "Teriyaki sousi bilan boyitilgan  4ta acchiq tovuq qanotchalari.",
+          "price": "37000",
+          "recomended": false
+        },
+        {
+          "id": 18,
+          "title": "MIX BOX",
+          "url": "https://kfc.com.uz/admin/files/5787.jpg",
+          "info": "5та ҳақиқий наггетслар ва стандарт байтслар. Сарҳил товуқнинг чинакам ишқивозлари микс боксни танлайди.",
+          "price": "25000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Bokslar va kombo",
+      "items": [
+        {
+          "id": 1,
+          "title": "CHEESEBURGER COMBO",
+          "url": "https://kfc.com.uz/admin/files/5826.jpg",
+          "info": "Chizburger, qarsildoq kartoshka fri va ichimlik tanlovingiz (Coca-Cola 0,4 l, Fanta 0,4 l, Sprite 0,4 l, qora choy 0,4 l yoki ko‘k choy 0,4 l)",
+          "price": "30000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "MEGA KOMBO",
+          "url": "https://kfc.com.uz/admin/files/5577.jpg",
+          "info": "To‘yimli va foydali taklif: Mega Kombo bilan to‘yib ovqatlaning, ko‘nglingiz ham to‘lsin! 20% tejang!",
+          "price": "45000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "KIDS BOX NAGETS",
+          "url": "https://kfc.com.uz/admin/files/5789.png",
+          "info": "KFC’dan  Kids Box — jajji gurmanlar uchun mukammal darajada mos keladigan mazali va to‘yimli tushlik. To‘plam ichiga tabiiy tovuq filesidan tayyorlangan oltita mazzali naggets, qarsildoq fri kartoshkasining kichik porsiyasi va tanlangan ta’mdagi sharbat kiradi. Ushbu to‘plam kichkintoyingizga to‘qlik va quvonchni ta’minlaydi",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "BOKSMASTER KOMBO",
+          "url": "https://kfc.com.uz/admin/files/5821.png",
+          "info": "Boxmaster (original yoki achchiq), qarsildoq kartoshka fri va ichimlik tanlovingiz (Coca-Cola 0,4 l, Fanta 0,4 l, Sprite 0,4 l, qora choy 0,4 l yoki ko‘k choy 0,4 l)",
+          "price": "45000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "Tvister Kombo",
+          "url": "https://kfc.com.uz/admin/files/5823.jpg",
+          "info": "Tvister (original yoki achchiq), qarsildoq kartoshka fri va ichimlik tanlovingiz (Coca-Cola 0,4 l, Fanta 0,4 l, Sprite 0,4 l, qora choy 0,4 l yoki ko‘k choy 0,4 l)",
+          "price": "35000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "Twister Junior Kombo",
+          "url": "https://kfc.com.uz/admin/files/5824.jpg",
+          "info": "Tvister Junior, qarsildoq kartoshka fri va ichimlik tanlovingiz (Coca-Cola 0,4 l, Fanta 0,4 l, Sprite 0,4 l, qora choy 0,4 l yoki ko‘k choy 0,4 l)",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "NAGGETS BOKS",
+          "url": "https://kfc.com.uz/admin/files/4509.jpg",
+          "info": "5 original naggetslar va sirti qarsillaydigan, ichi yumshoq mazali fri kartoshkasi - haqiqiy tovuq ixlosmandlarining asl tanlovi!  ",
+          "price": "22000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "FRENDS BOKS ASSORTI",
+          "url": "https://kfc.com.uz/admin/files/4418.jpg",
+          "info": "Har bir boks tarkibida: 5 ta mazzali oyoqcha, 10 ta karsildoq qanotcha, 5 ta strips, 270 gramm mazzali baytslar va bir basket to‘la tillarang fri bor. Yaqinlar davrasida mazali tamaddi uchun aniq yetadi",
+          "price": "195000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "KIDS BOX LONGER",
+          "url": "https://kfc.com.uz/admin/files/5788.png",
+          "info": "KFC’dan  Kids Box — bolalar uchun maxsus yaratilgan mazali va muvozanatli tushlik. To‘plam ichiga mayin tovuq filesi va barra sabzavotli Longer, qarsildoq fri kartoshkasining kichik porsiyasi va tanlangan ta’mdagi sharbat kiradi. Ushbu kombo kichkintoyingizni to‘q va quvnoq qiladi",
+          "price": "27000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "Shefburger Kombo",
+          "url": "https://kfc.com.uz/admin/files/5825.jpg",
+          "info": "Chefburger (original yoki achchiq), qarsildoq kartoshka fri va ichimlik tanlovingiz (Coca-Cola 0,4 l, Fanta 0,4 l, Sprite 0,4 l, qora choy 0,4 l yoki ko‘k choy 0,4 l).",
+          "price": "35000",
+          "recomended": false
+        },
+        {
+          "id": 11,
+          "title": "Longer kombo",
+          "url": "https://kfc.com.uz/admin/files/5822.jpg",
+          "info": "Longer, qarsildoq kartoshka fri va ichimlik tanlovingiz (Coca-Cola 0,4 l, Fanta 0,4 l, Sprite 0,4 l, qora choy 0,4 l yoki ko‘k choy 0,4 l).",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 12,
+          "title": "SHEF PITA COMBO",
+          "url": "https://kfc.com.uz/admin/files/5828.jpg",
+          "info": "Shef Pita Kombo — tez, mazali va to‘yimli  tanlov! Kombo tarkibida: Shef Pita, kichik kartoshka fri va tanlovingiz bo‘yicha ichimlik. Tez , mazzali va qulay lazzat!",
+          "price": "40000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Lanchbokslar",
+      "items": [
+        {
+          "id": 1,
+          "title": "LANCHBOKS MEGA 55 000 SO'MGA 5TASI",
+          "url": "https://kfc.com.uz/admin/files/5578.jpg",
+          "info": "Tuyimli va shirin lanchboks - Mega Tvister/Mega Tvister Achchiq, Baytslar 60 gr, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,4 litrli Ichimlik hamda Sousdan iborat.",
+          "price": "55000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "LANCH BOKS 5TASI 40.000",
+          "url": "https://kfc.com.uz/admin/files/5795.jpg",
+          "info": "Yoqimli va tuyimli lanchboks - Chizburger, Baytslar 60 gr, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,3 litrli Ichimlik hamda Sousdan iborat",
+          "price": "40000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "LANCH BOKS 5TASI 50.000",
+          "url": "https://kfc.com.uz/admin/files/5793.jpg",
+          "info": "Tuyimli va shirin lanchboks - Boksmaster, Baytslar 60 gr, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,4 litrli Ichimlik hamda Sousdan iborat.",
+          "price": "50000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "LANCH BOKS SANDERS 5TASI 50.000",
+          "url": "https://kfc.com.uz/admin/files/5791.jpg",
+          "info": "Tuyimli va shirin lanchboks - Sanders Burger, Baytslar 60 gr, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,4 litrli Ichimlik hamda Sousdan iborat",
+          "price": "50000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "LANCHBOKS JUNIOR 30 000 SO'MGA 5TASI",
+          "url": "https://kfc.com.uz/admin/files/5796.jpg",
+          "info": "Yoqimli va yengil lanchboks - Tvister Junior, 2ta Naggetslar, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,3 litrli Ichimlik hamda Sousdan iborat",
+          "price": "30000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "LANCH BOKS 5TASI 45.000",
+          "url": "https://kfc.com.uz/admin/files/5794.jpg",
+          "info": "Mazzali va yoqimli lanchboks - Tvister, Baytslar 60 gr, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,3 litrli Ichimlik hamda Sousdan iborat",
+          "price": "45000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "LANCH BOKS SHEF 5TASI 45.000",
+          "url": "https://kfc.com.uz/admin/files/5792.jpg",
+          "info": "Yoqimli va tuyimli lanchboks - Shefburger, Baytslar 60 gr, Kichik Fri Kartoshkasi, tanlovingiz bo'yicha 0,3 litrli Ichimlik hamda Sousdan iborat",
+          "price": "45000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "LUNCHBOX SHEF PITA 5TASI 50.000",
+          "url": "https://kfc.com.uz/admin/files/5827.jpg ",
+          "info": "Shef Pita Lunchboks — to‘yimli va mazali taom izlayotganlar uchun ideal tanlov! Tarkibida: Shef Pita, kichik kartoshka fri, mazali baytslar, tanlov bo‘yicha ichimlik va sevimli sousingiz. Hammasi bitta qulay boksda — haqiqiy Shef darajasidagi lazzat",
+          "price": "50000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Kartoshka va sneklar",
+      "items": [
+        {
+          "id": 1,
+          "title": "FRI M",
+          "url": "https://kfc.com.uz/admin/files/4518.jpg",
+          "info": "Biz kartoshka tilimchalarida siz yoqtirgan fri ta'mini yanada ko‘proq saqlab qoldik. U siz yoqtirgandek – sirti karsillaydigan, ichi yumshoq va uvalanadigan bo‘lib pishyapti.",
+          "price": "16000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "FRI BASKETI",
+          "url": "https://kfc.com.uz/admin/files/4519.jpg",
+          "info": "Biz kartoshka tilimchalarida siz yoqtirgan fri ta'mini yanada ko‘proq saqlab qoldik. U siz yoqtirgandek – sirti karsillaydigan, ichi yumshoq va uvalanadigan bo‘lib pishyapti.",
+          "price": "27000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "XASHBRAUN",
+          "url": "https://kfc.com.uz/admin/files/4571.jpg",
+          "info": "Frityurda qizartirib pishirilgan kartoshka oladisi",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "Qarsildoq To‘pchalar 6 dona",
+          "url": "https://kfc.com.uz/admin/files/5522.jpg",
+          "info": "KFC da yangilik - qarsildoq kartoshkali sarimsoq-pishloqli to‘pchalarni tatib ko‘ring! Usti qarsildoq, ichida esa mayin kartoshka, xushta’m sarimsoq va erigan pishloq. Tatib ko‘rishga shoshiling!",
+          "price": "25000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "Qarsildoq To‘pchalar 3 dona",
+          "url": "https://kfc.com.uz/admin/files/5563.jpg",
+          "info": "KFC da yangilik - qarsildoq kartoshkali sarimsoq-pishloqli to‘pchalarni tatib ko‘ring! Usti qarsildoq, ichida esa mayin kartoshka, xushta’m sarimsoq va erigan pishloq. Tatib ko‘rishga shoshiling!",
+          "price": "13000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "FRI S",
+          "url": "https://kfc.com.uz/admin/files/4517.jpg",
+          "info": "Biz kartoshka tilimchalarida siz yoqtirgan fri ta'mini yanada ko‘proq saqlab qoldik. U siz yoqtirgandek – sirti karsillaydigan, ichi yumshoq va uvalanadigan bo‘lib pishyapti. ",
+          "price": "11000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "SANDERS FRI KARTOSHKASI",
+          "url": "https://kfc.com.uz/admin/files/5120.jpg",
+          "info": "Sanders Fri kartoshkasi, bu — qovurilgan fri kartoshka bo‘laklarining porsiyasi bo‘lib, original sousdagi qovurilgan karsillama piyoz bilan beriladi.",
+          "price": "21000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "BULOCHKA",
+          "url": "https://kfc.com.uz/admin/files/4526.jpg",
+          "info": "bulochka",
+          "price": "5000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "Qarsildoq To‘pchalar 9 dona",
+          "url": "https://kfc.com.uz/admin/files/5523.jpg",
+          "info": "KFC da yangilik - qarsildoq kartoshkali sarimsoq-pishloqli to‘pchalarni tatib ko‘ring! Usti qarsildoq, ichida esa mayin kartoshka, xushta’m sarimsoq va erigan pishloq. Tatib ko‘rishga shoshiling!",
+          "price": "36000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Qaylalar va doplar",
+      "items": [
+        {
+          "id": 1,
+          "title": "CHILI NORDON-SHIRIN SOUSI",
+          "url": "https://kfc.com.uz/admin/files/4525.jpg",
+          "info": "Chili nordon-shirin sousi",
+          "price": "4000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "PISHLOQLI, ORIGINAL SOUS",
+          "url": "https://kfc.com.uz/admin/files/4523.jpg",
+          "info": "Pishloqli, original sous",
+          "price": "4000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "TOMATLI KETCHUP",
+          "url": "https://kfc.com.uz/admin/files/4522.jpg",
+          "info": "Tomatli ketchup",
+          "price": "4000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "SARIMSOQLI SOUS",
+          "url": "https://kfc.com.uz/admin/files/4524.jpg",
+          "info": "Sarimsoqli sous",
+          "price": "4000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Sovuq ichimliklar",
+      "items": [
+        {
+          "id": 1,
+          "title": "FUSE TEA QORA MANGO-ANANAS 0.5",
+          "url": "https://kfc.com.uz/admin/files/5549.jpg",
+          "info": "Fuse Tea 0,5л",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "FUSE TEA QORA SHAFTOLI 0,5",
+          "url": "https://kfc.com.uz/admin/files/5548.jpg",
+          "info": "Fuse Tea 0,5л",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "COCA-COLA 0,5L",
+          "url": "https://kfc.com.uz/admin/files/5328.jpg",
+          "info": "Coca-cola 0,5l",
+          "price": "10000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "FANTA 0,5L",
+          "url": "https://kfc.com.uz/admin/files/5330.jpg",
+          "info": "Fanta 0,5l",
+          "price": "10000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "FANTA 0,5L",
+          "url": "https://kfc.com.uz/admin/files/4529.jpg",
+          "info": "Fanta 0,5l",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "SHARBAT 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4537.jpg",
+          "info": "olcha",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "SHARBAT 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4539.jpg",
+          "info": "olma",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "COCA-COLA 0,5L",
+          "url": "https://kfc.com.uz/admin/files/4527.jpg",
+          "info": "Coca-cola 0,5l",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "MOXITO LIMONADI 0.5",
+          "url": "https://kfc.com.uz/admin/files/5779.jpg",
+          "info": "Yorqin laym, yalpiz va biroz shirin ta’mga ega tetiklantiruvchi ichimlik. Jazirama kunga juda mos keladi va KFC taomlari bilan ajoyib uyg‘unlashadi. Tetiklik quvvatini tatib ko‘ring!",
+          "price": "17000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "MANGO-MARAKUYA LIMONADI 0.5",
+          "url": "https://kfc.com.uz/admin/files/5782.jpg",
+          "info": "Tetiklantiruvchi mango-marakuyya limonadining chinakam tropik ta’mi chanqoqni qondirish va ta’mdan zavqlanish uchun maxsus yaratilgan.",
+          "price": "17000",
+          "recomended": true
+        },
+        {
+          "id": 11,
+          "title": "FUSE TEA YASHIL MANGO-MOYCHECHAK 0,5L",
+          "url": "https://kfc.com.uz/admin/files/5550.jpg",
+          "info": "Fuse Tea 0,5л",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 12,
+          "title": "FUSE TEA QORA LIMON 0,5",
+          "url": "https://kfc.com.uz/admin/files/5547.jpg",
+          "info": "Fuse Tea 0,5л",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 13,
+          "title": "SPRITE 0,5L",
+          "url": "https://kfc.com.uz/admin/files/5329.jpg",
+          "info": "Sprite 0,5l",
+          "price": "10000",
+          "recomended": false
+        },
+        {
+          "id": 14,
+          "title": "SPRITE 0,5L",
+          "url": "https://kfc.com.uz/admin/files/4528.jpg",
+          "info": "Sprite 0,5l",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 15,
+          "title": "BONAQUA GAZLANMAGAN SUV 0,5L",
+          "url": "https://kfc.com.uz/admin/files/4536.jpg",
+          "info": "BonAqua gazlamangan ichimlik suvi 0,5l",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 16,
+          "title": "SHARBAT 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4538.jpg",
+          "info": "shaftoli",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 17,
+          "title": "SHARBAT 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4540.jpg",
+          "info": "apelsin",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 18,
+          "title": "COCA-COLA NOLI 0,5 L SHISHA",
+          "url": "https://kfc.com.uz/admin/files/5533.jpg",
+          "info": "Coca-Cola 0,5l",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 19,
+          "title": "TROPIK FEYXOA LIMONADI 0.5",
+          "url": "https://kfc.com.uz/admin/files/5780.jpg",
+          "info": "Shirin mevalar ta’miga ega sersuv tropik feyxoa rezavor mevasining ekzotik ta’mi. Tetiklashtiradi, hayratga soladi va sevimli KFC taomlari bilan mukammal mos keladi!",
+          "price": "17000",
+          "recomended": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "category": "Issiq ichimliklar",
+      "items": [
+        {
+          "id": 1,
+          "title": "PISHLOQLI TOST+QAHVA (TANLOVGA HAVOLA)",
+          "url": "https://kfc.com.uz/admin/files/5338.png",
+          "info": "KFCdan qaynoq yangilik! Ishtahali Pishloqli tost + Qahva (tanlovga havola) uyg‘unligi – mukammal tamaddi",
+          "price": "16000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "KAPUCHINO 0,3L",
+          "url": "https://kfc.com.uz/admin/files/4552.jpg",
+          "info": "Kapuchino 0,3l",
+          "price": "15000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "LATTE 0,4L",
+          "url": "https://kfc.com.uz/admin/files/4555.jpg",
+          "info": "Latte 0,4 l",
+          "price": "17000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "LATTE 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4549.jpg",
+          "info": "Latte 0,2l",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "AMERIKANO 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4547.jpg",
+          "info": "Amerikano 0,2l ",
+          "price": "11000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "KO‘K CHOY 0,4L",
+          "url": "https://kfc.com.uz/admin/files/4558.jpg",
+          "info": "kok choy 0,4l",
+          "price": "6000",
+          "recomended": false
+        },
+        {
+          "id": 7,
+          "title": "QORA CHOY 0,4L",
+          "url": "https://kfc.com.uz/admin/files/4560.jpg",
+          "info": "Qora choy 0,4l",
+          "price": "16000",
+          "recomended": false
+        },
+        {
+          "id": 8,
+          "title": "HOT DRINK FEIJOA",
+          "url": "https://kfc.com.uz/admin/files/5534.jpg",
+          "info": "Feyxoaning yorqin ta’miga ega issiqlik beruvchi ichimlik o‘zida shirin va nordon mazalarni uyg‘unlashtirib, mayin tropik notalar bilan boyitilgan. Yilning sovuq mavsumi uchun ideal tanlov.",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 9,
+          "title": "KAPUCHINO 0,4 L",
+          "url": "https://kfc.com.uz/admin/files/4553.jpg",
+          "info": "Kapuchino 0,4 l",
+          "price": "17000",
+          "recomended": false
+        },
+        {
+          "id": 10,
+          "title": "KAPUCHINO 0,2L",
+          "url": "https://kfc.com.uz/admin/files/4548.jpg",
+          "info": "Kapuchino 0,2l",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 11,
+          "title": "LATTE 0,3L",
+          "url": "https://kfc.com.uz/admin/files/4554.jpg",
+          "info": "Latte 0,3l",
+          "price": "15000",
+          "recomended": false
+        },
+        {
+          "id": 12,
+          "title": "AMERIKANO 0,3L",
+          "url": "https://kfc.com.uz/admin/files/4550.jpg",
+          "info": "Amerikano 0,3l ",
+          "price": "14000",
+          "recomended": false
+        },
+        {
+          "id": 13,
+          "title": "IKKI HISSA ESPRESSO 0,1 L",
+          "url": "https://kfc.com.uz/admin/files/4546.jpg",
+          "info": "Ikki hissa Espresso 0,1 l",
+          "price": "11000",
+          "recomended": false
+        },
+        {
+          "id": 14,
+          "title": "KO‘K CHOY 0,3L",
+          "url": "https://kfc.com.uz/admin/files/4557.jpg",
+          "info": "Ko‘k choy 0,3l",
+          "price": "5000",
+          "recomended": false
+        },
+        {
+          "id": 15,
+          "title": "QORA CHOY 0,3L",
+          "url": "https://kfc.com.uz/admin/files/4559.jpg",
+          "info": "Qora choy 0,3l",
+          "price": "5000",
+          "recomended": false
+        },
+        {
+          "id": 16,
+          "title": "HOT DRINK GINGER",
+          "url": "https://kfc.com.uz/admin/files/5535.jpg",
+          "info": "Zanjabilning boy ta’miga ega issiqlik beruvchi ichimlik o‘tkir, xushbo‘y va tetiklashtiruvchi jihatlarga ega. Yilning sovuq mavsumi uchun ideal tanlov.",
+          "price": "12000",
+          "recomended": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "category": "Shirinliklar",
+      "items": [
+        {
+          "id": 1,
+          "title": "KARAMELLI DONAT",
+          "url": "https://kfc.com.uz/admin/files/4563.jpg",
+          "info": "Karamel bilan qoplangan va karamel bilan to‘ldirilgan donat, 67 gramm",
+          "price": "18000",
+          "recomended": false
+        },
+        {
+          "id": 2,
+          "title": "YONG‘OQLI DONAT",
+          "url": "https://kfc.com.uz/admin/files/4565.jpg",
+          "info": "Karamel bilan qoplangan va karamel bilan to‘ldirilgan donat, 67 gramm",
+          "price": "18000",
+          "recomended": false
+        },
+        {
+          "id": 3,
+          "title": "OLCHALI PIROGCHA",
+          "url": "https://kfc.com.uz/admin/files/4566.jpg",
+          "info": "Olchali djem bilan to‘ldirilgan pirogcha, 85 gramm",
+          "price": "12000",
+          "recomended": false
+        },
+        {
+          "id": 4,
+          "title": "DONAT OLMA-DOLCHIN",
+          "url": "https://kfc.com.uz/admin/files/4564.jpg",
+          "info": "Karamel bilan qoplangan va karamel bilan to‘ldirilgan donat, 67 gramm",
+          "price": "18000",
+          "recomended": false
+        },
+        {
+          "id": 5,
+          "title": "QULUPNAY DONAT",
+          "url": "https://kfc.com.uz/admin/files/5388.jpg",
+          "info": "Qulupnay bilan qoplangan va qulupnay bilan to‘ldirilgan donat",
+          "price": "18000",
+          "recomended": false
+        },
+        {
+          "id": 6,
+          "title": "Wild Berry pie",
+          "url": "https://kfc.com.uz/admin/files/4564.jpg",
+          "info": "Karamel bilan qoplangan va karamel bilan to‘ldirilgan donat, 67 gramm",
+          "price": "12000",
+          "recomended": false
+        }
+      ]
+    }
+  ]
+}
